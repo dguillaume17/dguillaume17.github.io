@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Hello Rust</title>
+    
+<script type="module">
+import init, * as bindings from '/labs/hello-rust/hello-rust-49dd33c12e6e4c48.js';
+
+const wasm = await init({ module_or_path: '/labs/hello-rust/hello-rust-28e81f6b26e469f_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+  <link rel="modulepreload" href="/labs/hello-rust/hello-rust-49dd33c12e6e4c48.js" crossorigin="anonymous" integrity="sha384-0YHvA8e7jgcM7CtfyBzA9Fx0NN8Ds7EX8Hb3uGQPJIs9D7Nk3tE2PW/OfCz0yYwb"><link rel="preload" href="/labs/hello-rust/hello-rust-28e81f6b26e469f_bg.wasm" crossorigin="anonymous" integrity="sha384-KovioN0YTXMzDQ7/pEgjEXwrHYZIASkQCqCBaza694pUkrBlvZMrpgLC8kw4xErV" as="fetch" type="application/wasm"></head>
+  <body></body>
+</html>
