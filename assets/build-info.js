@@ -1,23 +1,25 @@
 // Injected by tools/deploy.sh into every deployed index.html: shows a floating banner with the
-// build number and deploy date, and reloads the page when a newer build is online.
+// branch, build number and deploy date, and reloads the page when a newer build is online.
 (function () {
   'use strict';
 
   const BANNER_ID = 'deploy-build-info';
   const VERSION_PARAMETER = 'v';
 
-  function createBuildInfo(buildNumber, deployedAt) {
+  function createBuildInfo(branch, buildNumber, deployedAt) {
+    const isValidBranch = typeof branch === 'string' && branch.length > 0;
+    if (!isValidBranch) throw new Error('missing branch');
     const isValidBuildNumber = Number.isInteger(buildNumber) && buildNumber >= 1;
     if (!isValidBuildNumber) throw new Error('invalid build number: ' + buildNumber);
     const isValidDate = !Number.isNaN(deployedAt.getTime());
     if (!isValidDate) throw new Error('invalid deploy date');
-    return Object.freeze({ buildNumber: buildNumber, deployedAt: deployedAt });
+    return Object.freeze({ branch: branch, buildNumber: buildNumber, deployedAt: deployedAt });
   }
 
   function readLoadedBuild(scriptElement) {
     const buildNumber = Number(scriptElement.dataset.buildNumber);
     const deployedAt = new Date(scriptElement.dataset.deployedAt);
-    return createBuildInfo(buildNumber, deployedAt);
+    return createBuildInfo(scriptElement.dataset.branch, buildNumber, deployedAt);
   }
 
   function readBuildNumberFromHtml(html) {
@@ -35,7 +37,7 @@
 
   function formatBanner(buildInfo, message) {
     const deployedAt = buildInfo.deployedAt.toLocaleString();
-    const text = '#' + buildInfo.buildNumber + ' \u00b7 ' + deployedAt;
+    const text = buildInfo.branch + ' \u00b7 #' + buildInfo.buildNumber + ' \u00b7 ' + deployedAt;
     if (!message) return text;
     return text + ' \u00b7 ' + message;
   }
