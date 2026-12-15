@@ -4,67 +4,67 @@
       "name": "hello-angular",
       "path": "labs/hello-angular",
       "technology": "angular",
-      "branch": "claude/quirky-pascal-6gdmk6",
-      "folder": "claude-quirky-pascal-6gdmk6",
+      "branch": "main",
+      "folder": "main",
       "fingerprint": "469dea6ff53c64601e2c1705df3c7b48f61a3809",
       "buildNumber": 1,
-      "lastBuildAt": "2026-12-15T13:27:11Z",
-      "lastDeployAt": "2026-12-15T13:29:22Z"
+      "lastBuildAt": "2026-12-15T14:38:14Z",
+      "lastDeployAt": "2026-12-15T14:40:36Z"
     },
     {
       "name": "hello-blazor",
       "path": "labs/hello-blazor",
       "technology": "blazor",
-      "branch": "claude/quirky-pascal-6gdmk6",
-      "folder": "claude-quirky-pascal-6gdmk6",
+      "branch": "main",
+      "folder": "main",
       "fingerprint": "0b9d34a59bcb01e3f8a62796740da1c359addbfd",
       "buildNumber": 1,
-      "lastBuildAt": "2026-12-15T13:28:03Z",
-      "lastDeployAt": "2026-12-15T13:29:22Z"
+      "lastBuildAt": "2026-12-15T14:39:06Z",
+      "lastDeployAt": "2026-12-15T14:40:36Z"
     },
     {
       "name": "hello-cpp",
       "path": "labs/hello-cpp",
       "technology": "cpp",
-      "branch": "claude/quirky-pascal-6gdmk6",
-      "folder": "claude-quirky-pascal-6gdmk6",
+      "branch": "main",
+      "folder": "main",
       "fingerprint": "8c1380efff0a935feefc7da635daf0c56c6d1fe1",
       "buildNumber": 1,
-      "lastBuildAt": "2026-12-15T13:28:04Z",
-      "lastDeployAt": "2026-12-15T13:29:22Z"
+      "lastBuildAt": "2026-12-15T14:39:08Z",
+      "lastDeployAt": "2026-12-15T14:40:36Z"
     },
     {
       "name": "hello-flutter",
       "path": "labs/hello-flutter",
       "technology": "flutter",
-      "branch": "claude/quirky-pascal-6gdmk6",
-      "folder": "claude-quirky-pascal-6gdmk6",
+      "branch": "main",
+      "folder": "main",
       "fingerprint": "695ea563d48c475c2d3f6c1655ce1b36d66afcdc",
       "buildNumber": 1,
-      "lastBuildAt": "2026-12-15T13:28:49Z",
-      "lastDeployAt": "2026-12-15T13:29:22Z"
+      "lastBuildAt": "2026-12-15T14:39:59Z",
+      "lastDeployAt": "2026-12-15T14:40:36Z"
     },
     {
       "name": "hello-react",
       "path": "labs/hello-react",
       "technology": "react",
-      "branch": "claude/quirky-pascal-6gdmk6",
-      "folder": "claude-quirky-pascal-6gdmk6",
+      "branch": "main",
+      "folder": "main",
       "fingerprint": "464f83dc78d0a81f1bf8cb3ef1cbf840277c8efd",
       "buildNumber": 1,
-      "lastBuildAt": "2026-12-15T13:28:52Z",
-      "lastDeployAt": "2026-12-15T13:29:22Z"
+      "lastBuildAt": "2026-12-15T14:40:02Z",
+      "lastDeployAt": "2026-12-15T14:40:36Z"
     },
     {
       "name": "hello-rust",
       "path": "labs/hello-rust",
       "technology": "rust",
-      "branch": "claude/quirky-pascal-6gdmk6",
-      "folder": "claude-quirky-pascal-6gdmk6",
+      "branch": "main",
+      "folder": "main",
       "fingerprint": "6d81bf4b5dde9ffc6ee851f3acd662341bb8659a",
       "buildNumber": 1,
-      "lastBuildAt": "2026-12-15T13:29:21Z",
-      "lastDeployAt": "2026-12-15T13:29:22Z"
+      "lastBuildAt": "2026-12-15T14:40:35Z",
+      "lastDeployAt": "2026-12-15T14:40:36Z"
     }
   ]
 }
