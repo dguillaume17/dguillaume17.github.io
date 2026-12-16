@@ -3,7 +3,12 @@
     {
       "name": "hello-angular",
       "path": "labs/hello-angular",
-      "technology": "angular",
+      "apps": [
+        {
+          "name": null,
+          "stack": "angular"
+        }
+      ],
       "branch": "main",
       "folder": "main",
       "fingerprint": "469dea6ff53c64601e2c1705df3c7b48f61a3809",
@@ -14,7 +19,12 @@
     {
       "name": "hello-blazor",
       "path": "labs/hello-blazor",
-      "technology": "blazor",
+      "apps": [
+        {
+          "name": null,
+          "stack": "blazor"
+        }
+      ],
       "branch": "main",
       "folder": "main",
       "fingerprint": "0b9d34a59bcb01e3f8a62796740da1c359addbfd",
@@ -25,7 +35,12 @@
     {
       "name": "hello-cpp",
       "path": "labs/hello-cpp",
-      "technology": "cpp",
+      "apps": [
+        {
+          "name": null,
+          "stack": "cpp"
+        }
+      ],
       "branch": "main",
       "folder": "main",
       "fingerprint": "8c1380efff0a935feefc7da635daf0c56c6d1fe1",
@@ -36,7 +51,12 @@
     {
       "name": "hello-flutter",
       "path": "labs/hello-flutter",
-      "technology": "flutter",
+      "apps": [
+        {
+          "name": null,
+          "stack": "flutter"
+        }
+      ],
       "branch": "main",
       "folder": "main",
       "fingerprint": "695ea563d48c475c2d3f6c1655ce1b36d66afcdc",
@@ -47,7 +67,12 @@
     {
       "name": "hello-react",
       "path": "labs/hello-react",
-      "technology": "react",
+      "apps": [
+        {
+          "name": null,
+          "stack": "react"
+        }
+      ],
       "branch": "main",
       "folder": "main",
       "fingerprint": "464f83dc78d0a81f1bf8cb3ef1cbf840277c8efd",
@@ -58,7 +83,12 @@
     {
       "name": "hello-rust",
       "path": "labs/hello-rust",
-      "technology": "rust",
+      "apps": [
+        {
+          "name": null,
+          "stack": "rust"
+        }
+      ],
       "branch": "main",
       "folder": "main",
       "fingerprint": "6d81bf4b5dde9ffc6ee851f3acd662341bb8659a",
@@ -67,70 +97,116 @@
       "lastDeployAt": "2026-12-15T14:40:36Z"
     },
     {
+      "name": "bankstatement-extractor",
+      "path": "projects/bankstatement-extractor",
+      "apps": [
+        {
+          "name": "BankStatements.Presentation.Web",
+          "stack": "blazor-app"
+        }
+      ],
+      "branch": "claude/focused-hypatia-ra4lli",
+      "folder": "claude-focused-hypatia-ra4lli",
+      "fingerprint": "23aa97cfb67e954c75670fbe6f65bec124e83122",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-16T20:35:47Z",
+      "lastDeployAt": "2026-12-16T20:38:07Z"
+    },
+    {
       "name": "hello-angular",
       "path": "labs/hello-angular",
-      "technology": "angular",
-      "branch": "claude/compassionate-cori-x6cs9o",
-      "folder": "claude-compassionate-cori-x6cs9o",
+      "apps": [
+        {
+          "name": null,
+          "stack": "angular-app"
+        }
+      ],
+      "branch": "claude/focused-hypatia-ra4lli",
+      "folder": "claude-focused-hypatia-ra4lli",
       "fingerprint": "469dea6ff53c64601e2c1705df3c7b48f61a3809",
       "buildNumber": 1,
-      "lastBuildAt": "2026-12-15T18:30:03Z",
-      "lastDeployAt": "2026-12-15T18:32:09Z"
+      "lastBuildAt": "2026-12-16T20:36:01Z",
+      "lastDeployAt": "2026-12-16T20:38:07Z"
     },
     {
       "name": "hello-blazor",
       "path": "labs/hello-blazor",
-      "technology": "blazor",
-      "branch": "claude/compassionate-cori-x6cs9o",
-      "folder": "claude-compassionate-cori-x6cs9o",
-      "fingerprint": "0b03e30ffc2b21cc09b0b3aef664f1bffdee5e65",
+      "apps": [
+        {
+          "name": null,
+          "stack": "blazor-app"
+        }
+      ],
+      "branch": "claude/focused-hypatia-ra4lli",
+      "folder": "claude-focused-hypatia-ra4lli",
+      "fingerprint": "0b9d34a59bcb01e3f8a62796740da1c359addbfd",
       "buildNumber": 1,
-      "lastBuildAt": "2026-12-15T18:30:47Z",
-      "lastDeployAt": "2026-12-15T18:32:09Z"
+      "lastBuildAt": "2026-12-16T20:36:46Z",
+      "lastDeployAt": "2026-12-16T20:38:07Z"
     },
     {
       "name": "hello-cpp",
       "path": "labs/hello-cpp",
-      "technology": "cpp",
-      "branch": "claude/compassionate-cori-x6cs9o",
-      "folder": "claude-compassionate-cori-x6cs9o",
+      "apps": [
+        {
+          "name": null,
+          "stack": "cpp-wasm-app"
+        }
+      ],
+      "branch": "claude/focused-hypatia-ra4lli",
+      "folder": "claude-focused-hypatia-ra4lli",
       "fingerprint": "8c1380efff0a935feefc7da635daf0c56c6d1fe1",
       "buildNumber": 1,
-      "lastBuildAt": "2026-12-15T18:30:49Z",
-      "lastDeployAt": "2026-12-15T18:32:09Z"
+      "lastBuildAt": "2026-12-16T20:36:48Z",
+      "lastDeployAt": "2026-12-16T20:38:07Z"
     },
     {
       "name": "hello-flutter",
       "path": "labs/hello-flutter",
-      "technology": "flutter",
-      "branch": "claude/compassionate-cori-x6cs9o",
-      "folder": "claude-compassionate-cori-x6cs9o",
+      "apps": [
+        {
+          "name": null,
+          "stack": "flutter-app"
+        }
+      ],
+      "branch": "claude/focused-hypatia-ra4lli",
+      "folder": "claude-focused-hypatia-ra4lli",
       "fingerprint": "695ea563d48c475c2d3f6c1655ce1b36d66afcdc",
       "buildNumber": 1,
-      "lastBuildAt": "2026-12-15T18:31:41Z",
-      "lastDeployAt": "2026-12-15T18:32:09Z"
+      "lastBuildAt": "2026-12-16T20:37:38Z",
+      "lastDeployAt": "2026-12-16T20:38:07Z"
     },
     {
       "name": "hello-react",
       "path": "labs/hello-react",
-      "technology": "react",
-      "branch": "claude/compassionate-cori-x6cs9o",
-      "folder": "claude-compassionate-cori-x6cs9o",
+      "apps": [
+        {
+          "name": null,
+          "stack": "react-app"
+        }
+      ],
+      "branch": "claude/focused-hypatia-ra4lli",
+      "folder": "claude-focused-hypatia-ra4lli",
       "fingerprint": "464f83dc78d0a81f1bf8cb3ef1cbf840277c8efd",
       "buildNumber": 1,
-      "lastBuildAt": "2026-12-15T18:31:44Z",
-      "lastDeployAt": "2026-12-15T18:32:09Z"
+      "lastBuildAt": "2026-12-16T20:37:41Z",
+      "lastDeployAt": "2026-12-16T20:38:07Z"
     },
     {
       "name": "hello-rust",
       "path": "labs/hello-rust",
-      "technology": "rust",
-      "branch": "claude/compassionate-cori-x6cs9o",
-      "folder": "claude-compassionate-cori-x6cs9o",
+      "apps": [
+        {
+          "name": null,
+          "stack": "rust-app"
+        }
+      ],
+      "branch": "claude/focused-hypatia-ra4lli",
+      "folder": "claude-focused-hypatia-ra4lli",
       "fingerprint": "6d81bf4b5dde9ffc6ee851f3acd662341bb8659a",
       "buildNumber": 1,
-      "lastBuildAt": "2026-12-15T18:32:09Z",
-      "lastDeployAt": "2026-12-15T18:32:09Z"
+      "lastBuildAt": "2026-12-16T20:38:06Z",
+      "lastDeployAt": "2026-12-16T20:38:07Z"
     }
   ]
 }
