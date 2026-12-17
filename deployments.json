@@ -95,6 +95,118 @@
       "buildNumber": 1,
       "lastBuildAt": "2026-12-15T14:40:35Z",
       "lastDeployAt": "2026-12-15T14:40:36Z"
+    },
+    {
+      "name": "bankstatement-extractor",
+      "path": "projects/bankstatement-extractor",
+      "apps": [
+        {
+          "name": "BankStatements.Presentation.Web",
+          "stack": "blazor-app"
+        }
+      ],
+      "branch": "claude/cool-curie-ynqvmz",
+      "folder": "claude-cool-curie-ynqvmz",
+      "fingerprint": "5b27448e947ac36ff11907e0c93f2a906ac0cbf4",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-17T07:49:38Z",
+      "lastDeployAt": "2026-12-17T07:51:59Z"
+    },
+    {
+      "name": "hello-angular",
+      "path": "labs/hello-angular",
+      "apps": [
+        {
+          "name": null,
+          "stack": "angular-app"
+        }
+      ],
+      "branch": "claude/cool-curie-ynqvmz",
+      "folder": "claude-cool-curie-ynqvmz",
+      "fingerprint": "469dea6ff53c64601e2c1705df3c7b48f61a3809",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-17T07:49:51Z",
+      "lastDeployAt": "2026-12-17T07:51:59Z"
+    },
+    {
+      "name": "hello-blazor",
+      "path": "labs/hello-blazor",
+      "apps": [
+        {
+          "name": null,
+          "stack": "blazor-app"
+        }
+      ],
+      "branch": "claude/cool-curie-ynqvmz",
+      "folder": "claude-cool-curie-ynqvmz",
+      "fingerprint": "0b9d34a59bcb01e3f8a62796740da1c359addbfd",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-17T07:50:38Z",
+      "lastDeployAt": "2026-12-17T07:51:59Z"
+    },
+    {
+      "name": "hello-cpp",
+      "path": "labs/hello-cpp",
+      "apps": [
+        {
+          "name": null,
+          "stack": "cpp-wasm-app"
+        }
+      ],
+      "branch": "claude/cool-curie-ynqvmz",
+      "folder": "claude-cool-curie-ynqvmz",
+      "fingerprint": "8c1380efff0a935feefc7da635daf0c56c6d1fe1",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-17T07:50:40Z",
+      "lastDeployAt": "2026-12-17T07:51:59Z"
+    },
+    {
+      "name": "hello-flutter",
+      "path": "labs/hello-flutter",
+      "apps": [
+        {
+          "name": null,
+          "stack": "flutter-app"
+        }
+      ],
+      "branch": "claude/cool-curie-ynqvmz",
+      "folder": "claude-cool-curie-ynqvmz",
+      "fingerprint": "695ea563d48c475c2d3f6c1655ce1b36d66afcdc",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-17T07:51:31Z",
+      "lastDeployAt": "2026-12-17T07:51:59Z"
+    },
+    {
+      "name": "hello-react",
+      "path": "labs/hello-react",
+      "apps": [
+        {
+          "name": null,
+          "stack": "react-app"
+        }
+      ],
+      "branch": "claude/cool-curie-ynqvmz",
+      "folder": "claude-cool-curie-ynqvmz",
+      "fingerprint": "464f83dc78d0a81f1bf8cb3ef1cbf840277c8efd",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-17T07:51:33Z",
+      "lastDeployAt": "2026-12-17T07:51:59Z"
+    },
+    {
+      "name": "hello-rust",
+      "path": "labs/hello-rust",
+      "apps": [
+        {
+          "name": null,
+          "stack": "rust-app"
+        }
+      ],
+      "branch": "claude/cool-curie-ynqvmz",
+      "folder": "claude-cool-curie-ynqvmz",
+      "fingerprint": "6d81bf4b5dde9ffc6ee851f3acd662341bb8659a",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-17T07:51:59Z",
+      "lastDeployAt": "2026-12-17T07:51:59Z"
     }
   ]
 }

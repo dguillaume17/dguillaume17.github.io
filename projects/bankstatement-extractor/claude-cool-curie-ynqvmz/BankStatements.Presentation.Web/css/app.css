@@ -1,0 +1,46 @@
+body {
+    font-family: system-ui, sans-serif;
+    margin: 2rem;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+th,
+td {
+    border-bottom: 1px solid #ddd;
+    padding: 0.25rem 0.5rem;
+    text-align: left;
+    white-space: nowrap;
+}
+
+td.wrap {
+    white-space: normal;
+}
+
+.amount {
+    text-align: right;
+}
+
+tr.balance {
+    font-weight: bold;
+}
+
+tr.unrecognized {
+    color: #8a5a00;
+}
+
+.balanced {
+    color: #1b6e2a;
+}
+
+.unbalanced,
+.error {
+    color: #b00020;
+}
+
+#blazor-error-ui {
+    display: none;
+}
