@@ -95,6 +95,118 @@
       "buildNumber": 1,
       "lastBuildAt": "2026-12-15T14:40:35Z",
       "lastDeployAt": "2026-12-15T14:40:36Z"
+    },
+    {
+      "name": "bankstatement-extractor",
+      "path": "projects/bankstatement-extractor",
+      "apps": [
+        {
+          "name": "BankStatements.Presentation.Web",
+          "stack": "dotnet-core-10"
+        }
+      ],
+      "branch": "claude/adoring-hamilton-jb9vkx",
+      "folder": "claude-adoring-hamilton-jb9vkx",
+      "fingerprint": "0ed968c95fea79664e7a1eb7949436f68f621e0e",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-18T08:37:00Z",
+      "lastDeployAt": "2026-12-18T08:39:17Z"
+    },
+    {
+      "name": "hello-angular",
+      "path": "labs/hello-angular",
+      "apps": [
+        {
+          "name": null,
+          "stack": "angular-22"
+        }
+      ],
+      "branch": "claude/adoring-hamilton-jb9vkx",
+      "folder": "claude-adoring-hamilton-jb9vkx",
+      "fingerprint": "469dea6ff53c64601e2c1705df3c7b48f61a3809",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-18T08:37:12Z",
+      "lastDeployAt": "2026-12-18T08:39:17Z"
+    },
+    {
+      "name": "hello-blazor",
+      "path": "labs/hello-blazor",
+      "apps": [
+        {
+          "name": null,
+          "stack": "blazor-wasm-10"
+        }
+      ],
+      "branch": "claude/adoring-hamilton-jb9vkx",
+      "folder": "claude-adoring-hamilton-jb9vkx",
+      "fingerprint": "0b9d34a59bcb01e3f8a62796740da1c359addbfd",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-18T08:37:58Z",
+      "lastDeployAt": "2026-12-18T08:39:17Z"
+    },
+    {
+      "name": "hello-cpp",
+      "path": "labs/hello-cpp",
+      "apps": [
+        {
+          "name": null,
+          "stack": "cpp-wasm-20"
+        }
+      ],
+      "branch": "claude/adoring-hamilton-jb9vkx",
+      "folder": "claude-adoring-hamilton-jb9vkx",
+      "fingerprint": "30121727a9737dc1237061584dfd3510de06637f",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-18T08:38:00Z",
+      "lastDeployAt": "2026-12-18T08:39:17Z"
+    },
+    {
+      "name": "hello-flutter",
+      "path": "labs/hello-flutter",
+      "apps": [
+        {
+          "name": null,
+          "stack": "flutter-3"
+        }
+      ],
+      "branch": "claude/adoring-hamilton-jb9vkx",
+      "folder": "claude-adoring-hamilton-jb9vkx",
+      "fingerprint": "8931f987c81ca78c43e589d98f0f8e75c7f8468f",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-18T08:38:43Z",
+      "lastDeployAt": "2026-12-18T08:39:17Z"
+    },
+    {
+      "name": "hello-react",
+      "path": "labs/hello-react",
+      "apps": [
+        {
+          "name": null,
+          "stack": "react-19"
+        }
+      ],
+      "branch": "claude/adoring-hamilton-jb9vkx",
+      "folder": "claude-adoring-hamilton-jb9vkx",
+      "fingerprint": "464f83dc78d0a81f1bf8cb3ef1cbf840277c8efd",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-18T08:38:46Z",
+      "lastDeployAt": "2026-12-18T08:39:17Z"
+    },
+    {
+      "name": "hello-rust",
+      "path": "labs/hello-rust",
+      "apps": [
+        {
+          "name": null,
+          "stack": "rust-2021"
+        }
+      ],
+      "branch": "claude/adoring-hamilton-jb9vkx",
+      "folder": "claude-adoring-hamilton-jb9vkx",
+      "fingerprint": "6d81bf4b5dde9ffc6ee851f3acd662341bb8659a",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-18T08:39:17Z",
+      "lastDeployAt": "2026-12-18T08:39:17Z"
     }
   ]
 }
