@@ -6,7 +6,7 @@
       "apps": [
         {
           "name": null,
-          "stack": "angular"
+          "template": "angular"
         }
       ],
       "branch": "main",
@@ -22,7 +22,7 @@
       "apps": [
         {
           "name": null,
-          "stack": "blazor"
+          "template": "blazor"
         }
       ],
       "branch": "main",
@@ -38,7 +38,7 @@
       "apps": [
         {
           "name": null,
-          "stack": "cpp-wasm-20"
+          "template": "cpp-wasm-20"
         }
       ],
       "branch": "main",
@@ -54,7 +54,7 @@
       "apps": [
         {
           "name": null,
-          "stack": "flutter-3"
+          "template": "flutter-3"
         }
       ],
       "branch": "main",
@@ -70,7 +70,7 @@
       "apps": [
         {
           "name": null,
-          "stack": "react"
+          "template": "react"
         }
       ],
       "branch": "main",
@@ -86,7 +86,7 @@
       "apps": [
         {
           "name": null,
-          "stack": "rust"
+          "template": "rust"
         }
       ],
       "branch": "main",
@@ -102,7 +102,7 @@
       "apps": [
         {
           "name": "BankStatements.Presentation.Web",
-          "stack": "dotnet-core-10"
+          "template": "dotnet-core-10"
         }
       ],
       "branch": "main",
@@ -111,6 +111,118 @@
       "buildNumber": 1,
       "lastBuildAt": "2026-12-18T09:06:35Z",
       "lastDeployAt": "2026-12-18T09:07:18Z"
+    },
+    {
+      "name": "bankstatement-extractor",
+      "path": "projects/bankstatement-extractor",
+      "apps": [
+        {
+          "name": "BankStatements.Presentation.Web",
+          "template": "dotnet-core-10-blazor-wasm"
+        }
+      ],
+      "branch": "claude/magical-knuth-4zwiq2",
+      "folder": "claude-magical-knuth-4zwiq2",
+      "fingerprint": "53ece8eca3198b93cc53cd24a56934e3dd50b858",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-20T12:21:50Z",
+      "lastDeployAt": "2026-12-20T12:23:40Z"
+    },
+    {
+      "name": "hello-angular-22",
+      "path": "labs/hello-angular-22",
+      "apps": [
+        {
+          "name": null,
+          "template": "angular-22"
+        }
+      ],
+      "branch": "claude/magical-knuth-4zwiq2",
+      "folder": "claude-magical-knuth-4zwiq2",
+      "fingerprint": "63fb89b7c38bd484ef131d6952819bd82ee5d84e",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-20T12:22:00Z",
+      "lastDeployAt": "2026-12-20T12:23:40Z"
+    },
+    {
+      "name": "hello-cpp-20",
+      "path": "labs/hello-cpp-20",
+      "apps": [
+        {
+          "name": null,
+          "template": "cpp-20"
+        }
+      ],
+      "branch": "claude/magical-knuth-4zwiq2",
+      "folder": "claude-magical-knuth-4zwiq2",
+      "fingerprint": "c744a9596ae49b264339a68aa0d0323a48a8da97",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-20T12:22:02Z",
+      "lastDeployAt": "2026-12-20T12:23:40Z"
+    },
+    {
+      "name": "hello-dotnet-core-10",
+      "path": "labs/hello-dotnet-core-10",
+      "apps": [
+        {
+          "name": "HelloDotnetCore10.Presentation.Web",
+          "template": "dotnet-core-10-blazor-wasm"
+        }
+      ],
+      "branch": "claude/magical-knuth-4zwiq2",
+      "folder": "claude-magical-knuth-4zwiq2",
+      "fingerprint": "89e5b7743a61563132b8a025b8b17b3e394b7d47",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-20T12:22:27Z",
+      "lastDeployAt": "2026-12-20T12:23:40Z"
+    },
+    {
+      "name": "hello-flutter-3",
+      "path": "labs/hello-flutter-3",
+      "apps": [
+        {
+          "name": null,
+          "template": "flutter-3"
+        }
+      ],
+      "branch": "claude/magical-knuth-4zwiq2",
+      "folder": "claude-magical-knuth-4zwiq2",
+      "fingerprint": "62a5e834feefb1c0a4a1a21be24fb8baeb5d4d08",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-20T12:23:21Z",
+      "lastDeployAt": "2026-12-20T12:23:40Z"
+    },
+    {
+      "name": "hello-react-19",
+      "path": "labs/hello-react-19",
+      "apps": [
+        {
+          "name": null,
+          "template": "react-19"
+        }
+      ],
+      "branch": "claude/magical-knuth-4zwiq2",
+      "folder": "claude-magical-knuth-4zwiq2",
+      "fingerprint": "c50bf3956c2fb2db2d6191b819d126a9a4c4820d",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-20T12:23:23Z",
+      "lastDeployAt": "2026-12-20T12:23:40Z"
+    },
+    {
+      "name": "hello-rust-2021",
+      "path": "labs/hello-rust-2021",
+      "apps": [
+        {
+          "name": null,
+          "template": "rust-2021"
+        }
+      ],
+      "branch": "claude/magical-knuth-4zwiq2",
+      "folder": "claude-magical-knuth-4zwiq2",
+      "fingerprint": "c926063cf1326962ba223acebd41afb762a264a2",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-20T12:23:40Z",
+      "lastDeployAt": "2026-12-20T12:23:40Z"
     }
   ]
 }

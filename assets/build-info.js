@@ -1,4 +1,4 @@
-// Injected by tools/deploy.sh into every deployed index.html: shows a floating banner with the
+// Injected by tools/run-gh-deploy.sh into every deployed index.html: shows a floating banner with the
 // branch, build number and deploy date, and reloads the page when a newer build is online.
 (function () {
   'use strict';

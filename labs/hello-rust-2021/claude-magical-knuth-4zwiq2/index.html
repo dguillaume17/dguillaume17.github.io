@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>hello-rust-2021</title>
+    
+<script type="module">
+import init, * as bindings from '/labs/hello-rust-2021/claude-magical-knuth-4zwiq2/hello-rust-2021-4b0b8b9476915606.js';
+
+const wasm = await init({ module_or_path: '/labs/hello-rust-2021/claude-magical-knuth-4zwiq2/hello-rust-2021-f6ab489ec0fe8a3d_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+  <link rel="modulepreload" href="/labs/hello-rust-2021/claude-magical-knuth-4zwiq2/hello-rust-2021-4b0b8b9476915606.js" crossorigin="anonymous" integrity="sha384-uytXtPKFdcTXIP+ofQTVBFDOZsId+jcoX3dR4MUda96uAb29Y6YNP7sSGxBj1kdd"><link rel="preload" href="/labs/hello-rust-2021/claude-magical-knuth-4zwiq2/hello-rust-2021-f6ab489ec0fe8a3d_bg.wasm" crossorigin="anonymous" integrity="sha384-lA6f6kuRBwQKGcXLc8Nj3Eb+xuS0PYD5Z2+gALsFdqN2nIHqjYNlNumDoB8l9aEC" as="fetch" type="application/wasm"><script src="/assets/build-info.js?v=38871327439dc9a1d6340f53d531d6bceaf6e871" data-site-path="/labs/hello-rust-2021/claude-magical-knuth-4zwiq2/" data-branch="claude/magical-knuth-4zwiq2" data-build-number="1" data-deployed-at="2026-12-20T12:23:40Z" defer></script></head>
+  <body></body>
+</html>
