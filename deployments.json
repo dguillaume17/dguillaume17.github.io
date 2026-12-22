@@ -111,6 +111,118 @@
       "buildNumber": 1,
       "lastBuildAt": "2026-12-18T09:06:35Z",
       "lastDeployAt": "2026-12-18T09:07:18Z"
+    },
+    {
+      "name": "bankstatement-extractor",
+      "path": "projects/bankstatement-extractor",
+      "apps": [
+        {
+          "name": "BankStatements.Presentation.Web",
+          "template": "dotnet-core-10-blazor-wasm"
+        }
+      ],
+      "branch": "claude/fervent-albattani-3xuxet",
+      "folder": "claude-fervent-albattani-3xuxet",
+      "fingerprint": "666bd844abfece6b7c217a387a9fc5017dcfdd39",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-22T14:37:19Z",
+      "lastDeployAt": "2026-12-22T14:39:05Z"
+    },
+    {
+      "name": "hello-angular-22",
+      "path": "labs/hello-angular-22",
+      "apps": [
+        {
+          "name": null,
+          "template": "angular-22"
+        }
+      ],
+      "branch": "claude/fervent-albattani-3xuxet",
+      "folder": "claude-fervent-albattani-3xuxet",
+      "fingerprint": "55d0d48dfcdf0fd0c554122a7d7631a5fde86db9",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-22T14:37:26Z",
+      "lastDeployAt": "2026-12-22T14:39:05Z"
+    },
+    {
+      "name": "hello-cpp-20",
+      "path": "labs/hello-cpp-20",
+      "apps": [
+        {
+          "name": null,
+          "template": "cpp-20"
+        }
+      ],
+      "branch": "claude/fervent-albattani-3xuxet",
+      "folder": "claude-fervent-albattani-3xuxet",
+      "fingerprint": "581c2c3b0e941109943ba4af7c02b1f3c20628aa",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-22T14:37:28Z",
+      "lastDeployAt": "2026-12-22T14:39:05Z"
+    },
+    {
+      "name": "hello-dotnet-core-10",
+      "path": "labs/hello-dotnet-core-10",
+      "apps": [
+        {
+          "name": "HelloDotnetCore10.Presentation.Web",
+          "template": "dotnet-core-10-blazor-wasm"
+        }
+      ],
+      "branch": "claude/fervent-albattani-3xuxet",
+      "folder": "claude-fervent-albattani-3xuxet",
+      "fingerprint": "a3bf328dab03743fabdb3552ff99273c8aeda6e7",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-22T14:37:54Z",
+      "lastDeployAt": "2026-12-22T14:39:05Z"
+    },
+    {
+      "name": "hello-flutter-3",
+      "path": "labs/hello-flutter-3",
+      "apps": [
+        {
+          "name": null,
+          "template": "flutter-3"
+        }
+      ],
+      "branch": "claude/fervent-albattani-3xuxet",
+      "folder": "claude-fervent-albattani-3xuxet",
+      "fingerprint": "94e137cc966deecd165646e5029cb070e8ef9cee",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-22T14:38:43Z",
+      "lastDeployAt": "2026-12-22T14:39:05Z"
+    },
+    {
+      "name": "hello-react-19",
+      "path": "labs/hello-react-19",
+      "apps": [
+        {
+          "name": null,
+          "template": "react-19"
+        }
+      ],
+      "branch": "claude/fervent-albattani-3xuxet",
+      "folder": "claude-fervent-albattani-3xuxet",
+      "fingerprint": "100f8486210e1680f6b08a819e1f055c2e3d9cf5",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-22T14:38:45Z",
+      "lastDeployAt": "2026-12-22T14:39:05Z"
+    },
+    {
+      "name": "hello-rust-2021",
+      "path": "labs/hello-rust-2021",
+      "apps": [
+        {
+          "name": null,
+          "template": "rust-2021"
+        }
+      ],
+      "branch": "claude/fervent-albattani-3xuxet",
+      "folder": "claude-fervent-albattani-3xuxet",
+      "fingerprint": "643718d748c6890346ab4a5b21ca2d8aa68b27ac",
+      "buildNumber": 1,
+      "lastBuildAt": "2026-12-22T14:39:05Z",
+      "lastDeployAt": "2026-12-22T14:39:05Z"
     }
   ]
 }
